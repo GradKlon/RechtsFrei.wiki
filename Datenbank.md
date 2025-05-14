@@ -1,0 +1,1 @@
+Für die Datenbank könnte die [MySQL-Datenbank der Universität Freiburg](https://rz.uni-freiburg.de/de/services/serverdienste/mysql) genutzt werden.
